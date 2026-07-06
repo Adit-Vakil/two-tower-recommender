@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# raw + cached data are large / reproducible — do not commit
+data/
+# model checkpoints
+*.pt
+*.ckpt
+.venv/
+venv/

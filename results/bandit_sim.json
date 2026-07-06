@@ -1,0 +1,20 @@
+{
+  "model": "bandit_sim",
+  "note": "SIMULATION on offline data, not a live bandit",
+  "n_arms": 500,
+  "rounds": 20000,
+  "best_arm_p": 0.95,
+  "greedy": {
+    "cumulative_regret": 7939.48,
+    "final_avg_regret_last_1k": 0.39697
+  },
+  "epsilon": {
+    "cumulative_regret": 1183.5,
+    "final_avg_regret_last_1k": 0.05042
+  },
+  "thompson": {
+    "cumulative_regret": 1651.56,
+    "final_avg_regret_last_1k": 0.03609
+  },
+  "seconds": 0.9
+}
